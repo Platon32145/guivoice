@@ -1,0 +1,24 @@
+name: VoiceHud
+version: '${version}'
+main: com.platinko.voicehud.VoiceHudPlugin
+api-version: '26.3'
+author: platinko
+description: Индикатор говорящих для Simple Voice Chat без клиентских модов
+softdepend: [voicechat, CharacterSwitcher]
+
+commands:
+  voicehud:
+    description: Управление индикатором говорящих
+    usage: /voicehud <reload|toggle>
+    permission: voicehud.use
+
+permissions:
+  voicehud.use:
+    description: Видеть индикатор и переключать его командой /voicehud toggle
+    default: true
+  voicehud.admin:
+    description: /voicehud reload
+    default: op
+  voicehud.hide:
+    description: Никогда не показывать индикатор этому игроку
+    default: false
