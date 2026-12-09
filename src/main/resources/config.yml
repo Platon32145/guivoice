@@ -1,0 +1,35 @@
+# VoiceHud — индикатор говорящих (Simple Voice Chat)
+
+# Через сколько миллисекунд тишины игрок считается замолчавшим.
+hold-ms: 400
+# Как часто обновлять индикатор (в тиках). 2 = 10 раз в секунду.
+update-ticks: 2
+# Максимум плашек в строке одновременно.
+max-speakers: 6
+# Максимальная ширина всей строки в пикселях интерфейса (лишние плашки не показываются).
+max-width: 380
+# Расстояние между плашками, px.
+gap: 4
+
+# Показывать говорящих из той же группы Simple Voice Chat независимо от расстояния.
+show-group-members: true
+# Не показывать говорящих, которые находятся в режиме наблюдателя.
+hide-spectators: true
+
+# Дистанция слышимости. Должна совпадать с настройками Simple Voice Chat
+# (voicechat-server.properties: max_voice_distance и whisper_distance).
+hear-distance: 48
+whisper-distance: 24
+
+# Что показывать на плашке: nick (ник игрока, Player#getName) или character (имя персонажа CharacterSwitcher).
+# Для nick ширина плашки считается точно, для character приблизительно (кириллица).
+name-source: nick
+# Цвет значка микрофона (hex).
+mic-color: "#55ff55"
+
+# Имя, если name-source: character, а у игрока нет персонажа.
+fallback-name: "Неизвестный"
+# Цвет имени (hex).
+name-color: "#ffffff"
+
+debug: false
