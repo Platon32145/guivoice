@@ -7,7 +7,8 @@ version = "1.0.0"
 
 repositories {
     mavenCentral()
-    maven { url = 'https://repo.purpurmc.org/snapshots' }
+    maven("https://repo.purpurmc.org/snapshots")
+}
     maven { url = 'https://maven.maxhenkel.de/repository/public/' }
 }
 
