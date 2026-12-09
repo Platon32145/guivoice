@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:${property("paperApiVersion")}")
+    compileOnly "org.purpurmc.purpur:purpur-api:${purpurApiVersion}"
     compileOnly("de.maxhenkel.voicechat:voicechat-api:${property("voicechatApiVersion")}")
 }
 
