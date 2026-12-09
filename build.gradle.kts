@@ -7,8 +7,8 @@ version = "1.0.0"
 
 repositories {
     mavenCentral()
-    maven("https://repo.papermc.io/repository/maven-public/")
-    maven("https://maven.maxhenkel.de/repository/public")
+    maven { url = 'https://repo.purpurmc.org/snapshots' }
+    maven { url = 'https://maven.maxhenkel.de/repository/public/' }
 }
 
 dependencies {
