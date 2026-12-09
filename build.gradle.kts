@@ -7,18 +7,22 @@ version = "1.0.0"
 
 repositories {
     mavenCentral()
+
     maven("https://repo.purpurmc.org/snapshots")
-}
-    maven { url = 'https://maven.maxhenkel.de/repository/public/' }
+    maven("https://maven.maxhenkel.de/repository/public/")
 }
 
 dependencies {
-    compileOnly("org.purpurmc.purpur:purpur-api:${purpurApiVersion}")
+    compileOnly("org.purpurmc.purpur:purpur-api:${property("purpurApiVersion")}")
     compileOnly("de.maxhenkel.voicechat:voicechat-api:${property("voicechatApiVersion")}")
 }
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(property("javaVersion").toString().toInt()))
+    toolchain {
+        languageVersion.set(
+            JavaLanguageVersion.of(property("javaVersion").toString().toInt())
+        )
+    }
 }
 
 tasks.withType<JavaCompile> {
